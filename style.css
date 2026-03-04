@@ -1,0 +1,95 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#1cc88a);
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(0,0,0,0.3);
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:600;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.hero{
+text-align:center;
+padding:150px 20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+background:white;
+color:black;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:100px 60px;
+text-align:center;
+}
+
+.skills span{
+display:inline-block;
+background:rgba(255,255,255,0.2);
+padding:12px 20px;
+margin:10px;
+border-radius:25px;
+}
+
+.skills span:hover{
+background:white;
+color:black;
+}
+
+.project-card{
+background:rgba(255,255,255,0.2);
+padding:25px;
+margin:20px;
+border-radius:15px;
+display:inline-block;
+max-width:300px;
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+background:white;
+color:black;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.4);
+}
